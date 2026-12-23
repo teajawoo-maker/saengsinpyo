@@ -16,7 +16,7 @@
  * 어차피 스크립트 주소에 그대로 실려 나가는 공개 값이라 코드에 둔다.
  */
 export const ADSENSE_CLIENT =
-  process.env.NEXT_PUBLIC_ADSENSE_CLIENT ?? 'ca-pub-2389705168121700';
+  process.env.NEXT_PUBLIC_ADSENSE_CLIENT ?? 'ca-pub-4963638838326204';
 
 export const isAdsenseEnabled = ADSENSE_CLIENT.length > 0;
 
@@ -26,7 +26,7 @@ export const isAdsenseEnabled = ADSENSE_CLIENT.length > 0;
  */
 export const AD_SLOTS = {
   /** 홈 화면 맨 아래 (saengsinpyo-home-bottom) */
-  homeBottom: process.env.NEXT_PUBLIC_ADSENSE_SLOT_HOME ?? '4161910707',
+  homeBottom: process.env.NEXT_PUBLIC_ADSENSE_SLOT_HOME ?? '5523679907',
   /** 가이드 글 끝 (saengsinpyo-article-end) */
-  articleEnd: process.env.NEXT_PUBLIC_ADSENSE_SLOT_ARTICLE ?? '3749023332',
+  articleEnd: process.env.NEXT_PUBLIC_ADSENSE_SLOT_ARTICLE ?? '6645189880',
 } as const;
