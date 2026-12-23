@@ -161,8 +161,8 @@ export default function ChuseokPage() {
                 </table>
               </div>
               <p className="text-xs mt-2" style={{ color: 'var(--text-muted)' }}>
-                ※ 한국천문연구원(KASI) 음양력 데이터 기준. 연휴가 토·일과 겹치면
-                대체공휴일이 생길 수 있으니 그해 정부 발표를 확인하세요.
+                ※ 한국천문연구원(KASI) 음양력 데이터 기준. 연휴가 일요일과 겹치면
+                대체공휴일이 생깁니다. 토요일은 해당하지 않아요.
               </p>
             </Section>
 

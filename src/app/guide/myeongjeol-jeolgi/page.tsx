@@ -90,7 +90,7 @@ export default function MyeongjeolPage() {
 
           <Section title="음력 명절 — 해마다 날짜가 달라집니다">
             <ul className="space-y-2.5">
-              <li className="flex gap-2"><span className="shrink-0">🎊</span><span><strong>설날</strong> — 음력 1월 1일. 한 해의 첫날이자 띠가 바뀌는 날입니다.</span></li>
+              <li className="flex gap-2"><span className="shrink-0">🎊</span><span><strong>설날</strong> — 음력 1월 1일. 한 해의 첫날이자 띠가 바뀌는 날입니다. <Link href="/guide/seollal" style={{ color: 'var(--accent)', fontWeight: 600 }}>연휴·대체공휴일 보기</Link></span></li>
               <li className="flex gap-2"><span className="shrink-0">🌕</span><span><strong>정월대보름</strong> — 음력 1월 15일. 새해 첫 보름달에 오곡밥과 부럼을 먹습니다.</span></li>
               <li className="flex gap-2"><span className="shrink-0">🌿</span><span><strong>단오</strong> — 음력 5월 5일. 수릿날이라고도 하며, 창포물에 머리를 감던 풍습이 있습니다.</span></li>
               <li className="flex gap-2"><span className="shrink-0">⭐</span><span><strong>칠석</strong> — 음력 7월 7일. 견우와 직녀가 만난다는 날입니다.</span></li>

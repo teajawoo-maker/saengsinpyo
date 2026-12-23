@@ -105,6 +105,16 @@ export const GUIDES: Guide[] = [
     updated: '2026-09-07',
   },
   {
+    slug: 'seollal',
+    emoji: '🎊',
+    title: '설날, 언제이고 무엇이 바뀌나요?',
+    description: '다가오는 설날과 연휴, 대체공휴일, 설날에 바뀌는 띠와 차례 시간을 한눈에',
+    rssDescription: '설날은 음력 1월 1일이라 해마다 양력 날짜가 달라집니다. 다가오는 설날과 연휴, 대체공휴일이 생기는 기준, 설날에 바뀌는 띠를 정리했습니다.',
+    tags: ['설 연휴', '대체공휴일', '띠 바뀌는 날'],
+    published: '2026-12-23',
+    updated: '2026-12-23',
+  },
+  {
     slug: 'chuseok-beolcho',
     emoji: '🌕',
     title: '추석, 언제 무엇을 하나요?',
